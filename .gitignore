@@ -1,0 +1,15 @@
+*.pyc
+__pycache__/
+*.log
+*.html
+slides/
+*.pdf
+*.png
+.env
+.venv/
+venv/
+env/
+.DS_Store
+.vscode/
+.idea/
+
