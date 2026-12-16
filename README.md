@@ -1,5 +1,7 @@
 # Office 365 SharePoint PowerPoint Downloader
 
+**English** | [Tiếng Việt](README-vi.md)
+
 A Python CLI that captures every slide of a SharePoint-hosted PowerPoint presentation and assembles them into a single PDF — no SharePoint editing permissions required.
 
 <!-- TODO(demo): add screenshot/GIF of a capture run (progress bar + resulting PDF) here -->
