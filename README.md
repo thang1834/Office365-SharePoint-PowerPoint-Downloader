@@ -71,7 +71,7 @@ The capture loop advances the presentation, waits for the page to stabilize, has
 
 ## License
 
-MIT — see [`LICENSE`](LICENSE).
+MITNC-1.0 (source-available, not OSI-approved; earlier releases keep old license) - see [`LICENSE`](LICENSE).
 
 > For educational and personal use. Respect Microsoft's terms of service, your organization's policies, and the copyright of presentation content. Only capture presentations you are authorized to access.
 
